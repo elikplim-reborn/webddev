@@ -1,0 +1,120 @@
+:root {
+  --page-color: #f4f7f5;
+  --card-color: #ffffff;
+  --header-color: #173b3f;
+  --text-color: #202b2b;
+  --link-color: #087e70;
+  --hover-color: #075e55;
+  --border-color: #c9d6d2;
+  --stripe-color: #eaf3f0;
+  --focus-color: #c75b12;
+  --light-text-color: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--page-color);
+  color: var(--text-color);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+header,
+footer {
+  padding: 1.5rem;
+  background-color: var(--header-color);
+  color: var(--light-text-color);
+  text-align: center;
+}
+
+main {
+  max-width: 70ch;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+section {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  background-color: var(--card-color);
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+a {
+  color: var(--link-color);
+}
+
+header a,
+footer a {
+  color: var(--light-text-color);
+}
+
+a:hover {
+  color: var(--hover-color);
+}
+
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--stripe-color);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  max-width: 35rem;
+  padding: 0.6rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.3rem;
+  font: inherit;
+}
+
+button {
+  padding: 0.7rem 1rem;
+  border: 0;
+  border-radius: 0.3rem;
+  background-color: var(--link-color);
+  color: var(--light-text-color);
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--hover-color);
+}
